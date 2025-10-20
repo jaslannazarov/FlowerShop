@@ -1,0 +1,251 @@
+body{
+    background-color: rgb(61, 61, 61);
+    margin: 0;
+    font-family:sans-serif;
+}
+.top {
+    padding: 20px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(31, 31, 31);
+}
+.logoname h3 {
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 700;
+    font-size: 35px;
+    color: rgb(150, 187, 255);
+}
+
+.links ul {
+    justify-content: center;
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    margin: 0;
+    padding: 0;
+}
+.links input{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 10px;
+    border-radius: 6px;
+    border: none;
+    width: 300px;
+}
+.links a {
+    text-decoration: none;
+    color: rgb(150, 187, 255);
+    font-weight: 600;
+    font-size: 18px;
+}
+.links img{
+    width: 25px;
+    height: 20px;
+}
+.place{
+    margin-top: 100px;
+    margin-left: 100px;
+    margin-right: 100px;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+.preview {
+    display: flex;
+    justify-content: center;
+}
+
+.create {
+    display: flex;
+    background-color: rgb(31, 31, 31);
+    border-radius: 40px;
+    width: 1500px;
+    height: 500px;
+    overflow: hidden;
+    box-shadow: 0 0 5px;
+}
+
+.slider {
+    width: 50%;
+    overflow: hidden;
+    position: relative;
+}
+.slides {
+    display: flex;
+    width: 500%;
+    animation: slide 10s infinite;
+}
+.slide {
+    width: 20%;
+    height: 500px;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.createtext {
+    width: 50%;
+    padding: 40px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.createtext h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+@keyframes slide {
+    0% { margin-left: 0; }
+    20% { margin-left: 0; }
+    25% { margin-left: -100%; }
+    45% { margin-left: -100%; }
+    50% { margin-left: -200%; }
+    70% { margin-left: -200%; }
+    75% { margin-left: -300%; }
+    95% { margin-left: -300%; }
+    100% { margin-left: 0; }
+}
+.name{
+    color: white;
+    justify-content: center;
+    text-align: center;
+    margin-top: 100px;
+}
+.catalog{
+    margin: 150px;
+    background-color:  rgb(27, 27, 27);
+    border-radius: 40px;
+    padding: 100px;
+    box-shadow: 0 0 5px;
+}
+.cards{
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+.card{
+    justify-content: center;
+    text-align: center;
+    display: flexbox;
+    width: 20%;
+    height: 20%;
+    background-color: rgb(61, 61, 61);
+    border-radius: 20px;
+    margin-bottom: 40px;
+    box-shadow: 0 0 5px;
+}
+.card:hover {
+    transition: 0.3s;
+    transform: scale(1.1);
+    cursor: pointer; 
+}
+.card img{
+    width: 100%;
+    height: auto;
+    display: block; 
+    border-radius: 10px;
+}
+.card h1{
+    color: rgb(255, 255, 255);
+    margin: 10px;
+}
+.card h2{
+    font-weight: 300;
+    color: rgb(255, 255, 255);
+    margin-top: 10px;
+}
+.card button {
+    background-color: rgb(150, 187, 255);
+    color: #000;
+    font-weight: 600;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+    margin-bottom: 10px;
+    transform: translateY(5px);
+}
+.card button:hover{
+    transform: translateY(-6px);
+}
+footer {
+    background-color: rgb(31, 31, 31);
+    color: white;
+    padding: 40px 0;
+    margin-top: 100px;
+    box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.footercontent {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.footerlinks {
+    justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.footerlinks a {
+    display: flex;
+    color: rgb(150, 187, 255);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+    font-size: 20px;
+}
+
+.footerlinks a:hover {
+    color: rgb(150, 187, 255);
+}
+
+.footerinfo p {
+    margin: 10px 0;
+    font-size: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    font-family: "Montserrat", sans-serif;
+
+}
+.video{
+    display: flex;
+    justify-content: center;
+    border-radius: 5px;
+}
+iframe{
+    border-radius: 20px;
+    box-shadow: 0 0 5px;
+    margin-top: 100px;
+}
+.catalog h2{
+    color: white;
+    justify-content: center;
+    text-align: center;
+}
